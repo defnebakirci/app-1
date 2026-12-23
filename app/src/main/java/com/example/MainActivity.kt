@@ -2,6 +2,7 @@ package com.example
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Box
@@ -15,6 +16,7 @@ import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AccountBalanceWallet
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.Home
@@ -27,6 +29,7 @@ import androidx.compose.material.icons.outlined.ReceiptLong
 import androidx.compose.material.icons.outlined.ShoppingBag
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
+import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -43,7 +46,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
@@ -59,6 +64,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.example.ui.ShopViewModel
+import com.example.ui.accounting.AccountingShell
 import com.example.ui.screens.CartScreen
 import com.example.ui.screens.CatalogScreen
 import com.example.ui.screens.CheckoutScreen
@@ -134,14 +140,23 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             GulerYapiTheme {
-                GulerYapiApp()
+                var showAccounting by remember { mutableStateOf(true) }
+                if (showAccounting) {
+                    AccountingShell(onSwitchToStore = { showAccounting = false })
+                } else {
+                    BackHandler { showAccounting = true }
+                    GulerYapiApp(onOpenAccounting = { showAccounting = true })
+                }
             }
         }
     }
 }
 
 @Composable
-fun GulerYapiApp(viewModel: ShopViewModel = viewModel()) {
+fun GulerYapiApp(
+    onOpenAccounting: () -> Unit = {},
+    viewModel: ShopViewModel = viewModel(),
+) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route ?: Routes.HOME
@@ -194,6 +209,21 @@ fun GulerYapiApp(viewModel: ShopViewModel = viewModel()) {
                         contentColor = MaterialTheme.colorScheme.surface,
                         actionColor = GulerGold,
                     )
+                }
+            },
+            floatingActionButton = {
+                if (currentRoute == Routes.HOME) {
+                    FloatingActionButton(
+                        onClick = onOpenAccounting,
+                        containerColor = GulerGold,
+                        contentColor = GulerNavyDeep,
+                        modifier = Modifier.testTag("store_to_accounting_fab"),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.AccountBalanceWallet,
+                            contentDescription = "Muhasebe Paneli",
+                        )
+                    }
                 }
             },
             bottomBar = {

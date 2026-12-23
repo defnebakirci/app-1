@@ -11,12 +11,16 @@ import androidx.room.RoomDatabase
         FavoriteEntity::class,
         OrderEntity::class,
         OrderItemEntity::class,
+        AccountingEntryEntity::class,
+        CariEntity::class,
+        InvoiceEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = false,
 )
 abstract class GulerDatabase : RoomDatabase() {
     abstract fun shopDao(): ShopDao
+    abstract fun accountingDao(): AccountingDao
 
     companion object {
         @Volatile

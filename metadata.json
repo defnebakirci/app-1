@@ -1,0 +1,6 @@
+{
+  "name": "Güler Yapı",
+  "description": "Güler Yapı Dekorasyon ürün kataloğu ve e-ticaret satış uygulaması: Akustik lambiri, PVC, dekoratif ve standart karopan ile metal klipin sistemleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

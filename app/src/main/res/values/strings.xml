@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">Güler Yapı</string>
+    <string name="brand_full_name">Güler Yapı Dekorasyon</string>
+    <string name="brand_tagline">Tavan ve Duvar Sistemleri</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Mağaza</string>
+    <string name="nav_catalog">Katalog</string>
+    <string name="nav_cart">Sepet</string>
+    <string name="nav_favorites">Favoriler</string>
+    <string name="nav_orders">Siparişler</string>
+
+    <!-- Home -->
+    <string name="hero_badge">2026 ÜRÜN KATALOĞU</string>
+    <string name="hero_title">Yaşam Alanlarına\nMimari Dokunuş</string>
+    <string name="hero_subtitle">Akustik lambiri, PVC, dekoratif ve standart karopan ile metal klipin tavan sistemleri.</string>
+    <string name="hero_cta">Kataloğu İncele</string>
+    <string name="section_categories">Ürün Kategorileri</string>
+    <string name="section_featured_acoustic">Akustik Lambiri Koleksiyonu</string>
+    <string name="section_decorative">Dekoratif Karopan Serisi</string>
+    <string name="section_pvc_popular">Öne Çıkan PVC Karopan</string>
+    <string name="action_see_all">Tümünü Gör</string>
+    <string name="calc_banner_title">m² Alan Hesaplayıcı</string>
+    <string name="calc_banner_subtitle">Oda ölçünüze göre kaç adet panel gerektiğini anında hesaplayın.</string>
+    <string name="price_notice">Gösterilen fiyatlar katalog referans fiyatlarıdır; kesin teklif sipariş onayında netleştirilir.</string>
+
+    <!-- Catalog -->
+    <string name="search_placeholder">Model, renk veya kod ara…</string>
+    <string name="category_all">Tümü</string>
+    <string name="sort_label">Sırala</string>
+    <string name="sort_recommended">Önerilen</string>
+    <string name="sort_price_asc">Fiyat: Düşükten Yükseğe</string>
+    <string name="sort_price_desc">Fiyat: Yüksekten Düşüğe</string>
+    <string name="sort_name_asc">İsme Göre (A-Z)</string>
+    <string name="empty_search_title">Ürün bulunamadı</string>
+    <string name="empty_search_subtitle">Farklı bir arama terimi veya kategori deneyebilirsiniz.</string>
+    <string name="clear_filters">Filtreleri Temizle</string>
+
+    <!-- Product Detail -->
+    <string name="product_detail_title">Ürün Detayı</string>
+    <string name="specs_title">Teknik Özellikler</string>
+    <string name="features_title">Öne Çıkan Avantajlar</string>
+    <string name="area_calc_title">Alan &amp; Adet Hesaplayıcı</string>
+    <string name="area_width_label">En (metre)</string>
+    <string name="area_length_label">Boy (metre)</string>
+    <string name="area_waste_toggle">%10 fire payı ekle</string>
+    <string name="add_to_cart">Sepete Ekle</string>
+    <string name="added_to_cart_snackbar">sepete eklendi</string>
+    <string name="spec_dimension">Ölçü</string>
+    <string name="spec_coverage">Panel Alanı</string>
+    <string name="spec_sku">Ürün Kodu</string>
+    <string name="spec_series">Seri</string>
+    <string name="spec_material">Malzeme</string>
+    <string name="spec_per_box">Koli / Paket</string>
+    <string name="favorite_add_cd">Favorilere ekle</string>
+    <string name="favorite_remove_cd">Favorilerden çıkar</string>
+    <string name="back_cd">Geri dön</string>
+    <string name="share_cd">Paylaş</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Sepetim</string>
+    <string name="empty_cart_title">Sepetiniz şu an boş</string>
+    <string name="empty_cart_subtitle">Katalogdaki panel modellerini inceleyerek projenize başlayabilirsiniz.</string>
+    <string name="promo_hint">İndirim kodu (GULER10)</string>
+    <string name="promo_apply">Uygula</string>
+    <string name="promo_applied">İndirim uygulandı: %10</string>
+    <string name="promo_invalid">Geçersiz indirim kodu</string>
+    <string name="summary_subtotal">Ara Toplam</string>
+    <string name="summary_discount">İndirim</string>
+    <string name="summary_shipping">Kargo</string>
+    <string name="summary_free_shipping">Ücretsiz</string>
+    <string name="summary_total">Genel Toplam</string>
+    <string name="checkout_cta">Siparişi Tamamla</string>
+    <string name="clear_cart_cd">Sepeti temizle</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorilerim</string>
+    <string name="empty_favorites_title">Henüz favori ürününüz yok</string>
+    <string name="empty_favorites_subtitle">Beğendiğiniz tavan ve duvar panellerini kalp ikonuna dokunarak kaydedin.</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Sipariş Onayı</string>
+    <string name="checkout_delivery_section">Teslimat Bilgileri</string>
+    <string name="field_full_name">Ad Soyad / Firma Adı</string>
+    <string name="field_phone">Telefon Numarası</string>
+    <string name="field_city">İl</string>
+    <string name="field_district">İlçe</string>
+    <string name="field_address">Açık Adres</string>
+    <string name="field_note">Sipariş Notu (isteğe bağlı)</string>
+    <string name="invoice_individual">Bireysel</string>
+    <string name="invoice_corporate">Kurumsal</string>
+    <string name="payment_section">Ödeme &amp; Teklif Yöntemi</string>
+    <string name="payment_bank">Havale / EFT</string>
+    <string name="payment_bank_desc">Banka bilgisi sipariş sonrası paylaşılır</string>
+    <string name="payment_door">Kapıda Ödeme</string>
+    <string name="payment_door_desc">Teslimat sırasında nakit veya kart</string>
+    <string name="payment_quote">Kurumsal Teklif</string>
+    <string name="payment_quote_desc">Proje bazlı özel fiyat teklifi al</string>
+    <string name="confirm_order_cta">Siparişi Onayla</string>
+    <string name="validation_error">Lütfen ad, telefon, il ve açık adres alanlarını doldurun.</string>
+
+    <!-- Orders -->
+    <string name="orders_title">Siparişlerim</string>
+    <string name="empty_orders_title">Henüz siparişiniz yok</string>
+    <string name="empty_orders_subtitle">Oluşturduğunuz siparişler ve proje teklif talepleri burada görünür.</string>
+    <string name="order_success_title">Siparişiniz Alındı</string>
+    <string name="order_success_subtitle">Sipariş özetiniz kaydedildi. Ekibimiz en kısa sürede teslimat detayları için sizinle iletişime geçecektir.</string>
+    <string name="order_share_summary">Özeti Paylaş</string>
+    <string name="order_back_to_orders">Siparişlerime Git</string>
+    <string name="order_continue_shopping">Alışverişe Dön</string>
+    <string name="order_status_received">Sipariş Alındı</string>
+    <string name="order_status_quote">Teklif Talebi</string>
+</resources>
